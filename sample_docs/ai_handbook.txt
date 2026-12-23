@@ -1,0 +1,7 @@
+Hybrid RAG combines lexical search (BM25) and semantic vector search (dense embeddings).
+BM25 excels at exact keyword matches such as product codes, error messages, and proper nouns.
+Vector search using embeddings like all-MiniLM-L6-v2 captures semantic meaning even when exact words differ.
+Reciprocal Rank Fusion (RRF) merges ranked lists from BM25 and vector search using the formula score = 1 / (k + rank).
+Always include source citations with chunk IDs and document names to reduce hallucinations and improve trust.
+For an 8 GB RAM laptop, running all-MiniLM-L6-v2 locally is fast and lightweight because it is only ~80 MB.
+Chunking documents with overlap (for example 250 characters with 50-character overlap) preserves context across boundaries.
