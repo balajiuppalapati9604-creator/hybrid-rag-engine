@@ -1,4 +1,29 @@
-﻿__pycache__/
-*.pyc
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Secrets & environment files
 .env
+.env.*
+*.key
 *.sqlite3
+.streamlit/secrets.toml
+
+# Local / personal test documents (keep sample_docs/ai_handbook.txt safe)
+*.pdf
+local_docs/
+uploads/
+*adhar*
+*aadhaar*
+*offer_letter*
+*offer-letter*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
